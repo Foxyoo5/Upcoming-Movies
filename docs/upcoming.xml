@@ -4,14 +4,14 @@
     <title>Upcoming Movies</title>
     <link>https://www.themoviedb.org/movie/upcoming</link>
     <description>Upcoming movies, from TMDB</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:43:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:37:32 +0000</lastBuildDate>
     <ttl>720</ttl>
     
     <item>
       <title>Avengers: Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
       <guid isPermaLink="false">1003596</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg" alt="Avengers: Doomsday" /><br/>Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg" type="image/jpeg" />
     </item>
@@ -19,15 +19,15 @@
       <title>Dune: Part Three</title>
       <link>https://www.themoviedb.org/movie/1170608</link>
       <guid isPermaLink="false">1170608</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
-      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg" alt="Dune: Part Three" /><br/>Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.]]></description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg" type="image/jpeg" />
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
+      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg" alt="Dune: Part Three" /><br/>Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.]]></description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Jumanji: Open World</title>
       <link>https://www.themoviedb.org/movie/1260649</link>
       <guid isPermaLink="false">1260649</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg" alt="Jumanji: Open World" /><br/>Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg" type="image/jpeg" />
     </item>
@@ -35,7 +35,7 @@
       <title>The Angry Birds Movie 3</title>
       <link>https://www.themoviedb.org/movie/1300926</link>
       <guid isPermaLink="false">1300926</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg" alt="The Angry Birds Movie 3" /><br/>Red faces his greatest challenge yet—surviving fatherhood… while saving the world.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg" type="image/jpeg" />
     </item>
@@ -43,15 +43,23 @@
       <title>Werwulf</title>
       <link>https://www.themoviedb.org/movie/1421903</link>
       <guid isPermaLink="false">1421903</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg" alt="Werwulf" /><br/>A harrowing tale of devotion, damnation and the devil within.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Debut</title>
+      <link>https://www.themoviedb.org/movie/1391239</link>
+      <guid isPermaLink="false">1391239</guid>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
+      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg" alt="The Debut" /><br/>When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.]]></description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Artificial</title>
       <link>https://www.themoviedb.org/movie/1492198</link>
       <guid isPermaLink="false">1492198</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg" alt="Artificial" /><br/>In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg" type="image/jpeg" />
     </item>
@@ -59,7 +67,7 @@
       <title>Coward</title>
       <link>https://www.themoviedb.org/movie/1437981</link>
       <guid isPermaLink="false">1437981</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg" alt="Coward" /><br/>Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg" type="image/jpeg" />
     </item>
@@ -67,7 +75,7 @@
       <title>Mr. Irrelevant</title>
       <link>https://www.themoviedb.org/movie/1372443</link>
       <guid isPermaLink="false">1372443</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg" alt="Mr. Irrelevant" /><br/>The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg" type="image/jpeg" />
     </item>
@@ -75,7 +83,7 @@
       <title>La Gradiva</title>
       <link>https://www.themoviedb.org/movie/1154730</link>
       <guid isPermaLink="false">1154730</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg" alt="La Gradiva" /><br/>Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg" type="image/jpeg" />
     </item>
@@ -83,7 +91,7 @@
       <title>Tender Loving Care</title>
       <link>https://www.themoviedb.org/movie/1370191</link>
       <guid isPermaLink="false">1370191</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg" alt="Tender Loving Care" /><br/>Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg" type="image/jpeg" />
     </item>
@@ -91,7 +99,7 @@
       <title>Look Back</title>
       <link>https://www.themoviedb.org/movie/1591675</link>
       <guid isPermaLink="false">1591675</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg" alt="Look Back" /><br/>Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg" type="image/jpeg" />
     </item>
@@ -99,47 +107,55 @@
       <title>Pendulum</title>
       <link>https://www.themoviedb.org/movie/1380163</link>
       <guid isPermaLink="false">1380163</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg" alt="Pendulum" /><br/>As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Dada</title>
-      <link>https://www.themoviedb.org/movie/1494621</link>
-      <guid isPermaLink="false">1494621</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
-      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/5q5oQB4j0pXAzI9fPTS75HoXn1L.jpg" alt="Dada" /><br/>A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.]]></description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/5q5oQB4j0pXAzI9fPTS75HoXn1L.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Cameron Winter at Carnegie Hall</title>
       <link>https://www.themoviedb.org/movie/1597242</link>
       <guid isPermaLink="false">1597242</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/2M76qcM9nL31pnQemARtd3P9tCH.jpg" alt="Cameron Winter at Carnegie Hall" /><br/>A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/2M76qcM9nL31pnQemARtd3P9tCH.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>The Greatest Showdown</title>
-      <link>https://www.themoviedb.org/movie/1726370</link>
-      <guid isPermaLink="false">1726370</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
-      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg" alt="The Greatest Showdown" /><br/>After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.]]></description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg" type="image/jpeg" />
+      <title>Dada</title>
+      <link>https://www.themoviedb.org/movie/1494621</link>
+      <guid isPermaLink="false">1494621</guid>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
+      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg" alt="Dada" /><br/>A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.]]></description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Bad Medicine</title>
       <link>https://www.themoviedb.org/movie/1826761</link>
       <guid isPermaLink="false">1826761</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/ubyaLDaTv5jt9SAmUFfBA7xJXgh.jpg" alt="Bad Medicine" /><br/>Bad Medicine follows the trail of hard evidence while laying out a step-by-step exposé of the tricks and tactics used to capture and control entire populations. Without understanding these methods we will remain vulnerable to future psychological operations.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/ubyaLDaTv5jt9SAmUFfBA7xJXgh.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Greatest Showdown</title>
+      <link>https://www.themoviedb.org/movie/1726370</link>
+      <guid isPermaLink="false">1726370</guid>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
+      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg" alt="The Greatest Showdown" /><br/>After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.]]></description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>To Hold a Mountain</title>
+      <link>https://www.themoviedb.org/movie/1596276</link>
+      <guid isPermaLink="false">1596276</guid>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
+      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg" alt="To Hold a Mountain" /><br/>In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.]]></description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Narayan Pustika 2 - Endless</title>
       <link>https://www.themoviedb.org/movie/951687</link>
       <guid isPermaLink="false">951687</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[This movie is the second part of the Narayana Pustika trilogy. In which there is a description of the troubles arising from the opening of the unimaginable door revealed by the great sages.]]></description>
       
     </item>
@@ -147,25 +163,9 @@
       <title>Apophis 2029</title>
       <link>https://www.themoviedb.org/movie/1286030</link>
       <guid isPermaLink="false">1286030</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:37:32 +0000</pubDate>
       <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg" alt="Apophis 2029" /><br/>On April 13, 2029, the asteroid Apophis will pass close enough to Earth, it will be below our satellites. It will dip below and pop back out.]]></description>
       <enclosure url="https://image.tmdb.org/t/p/w500/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>To Hold a Mountain</title>
-      <link>https://www.themoviedb.org/movie/1596276</link>
-      <guid isPermaLink="false">1596276</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
-      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg" alt="To Hold a Mountain" /><br/>In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.]]></description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>wyrdo</title>
-      <link>https://www.themoviedb.org/movie/1711282</link>
-      <guid isPermaLink="false">1711282</guid>
-      <pubDate>Thu, 10 Dec 2026 02:43:33 +0000</pubDate>
-      <description><![CDATA[<img src="https://image.tmdb.org/t/p/w500/ugCPRTqHrJrr0rHKXtpxYyx6tIJ.jpg" alt="wyrdo" /><br/>A Christmas dinner party is interrupted by an uninvited guest.]]></description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/ugCPRTqHrJrr0rHKXtpxYyx6tIJ.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
